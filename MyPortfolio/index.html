@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">My<span>Portfolio.</span></h2>
+
+        <ul id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <i class="fas fa-bars menu" id="menu"></i>
+    </nav>
+</header>
+
+<!-- Home -->
+<section class="home" id="home">
+    <div class="home-content">
+        <h3>Hello, I'm</h3>
+        <h1>Kalpesh Sonawane</h1>
+        <h2>I'm a <span id="typing"></span></h2>
+
+        <p>
+            A passionate student interested in technology,
+            web development and data analytics.
+            I enjoy learning new technologies and building
+            creative projects.
+        </p>
+
+        <div class="social">
+            <a href="https://github.com/" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="mailto:yourmail@gmail.com">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+
+        <a href="resume.pdf" download class="btn">
+            Download Resume
+        </a>
+    </div>
+
+    <div class="profile">
+        <div class="profile-circle">
+            <i class="fas fa-user"></i>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <div class="about-content">
+        <h3>Student & Aspiring Professional</h3>
+        <p>
+            I am a TYBCA student with an interest in web
+            development, software technologies and data analytics.
+
+            I have worked on academic projects and completed
+            internship tasks at TechnoHacks.
+
+            My goal is to improve my technical skills and
+            build practical solutions through technology.
+        </p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section class="skills" id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skill-container">
+
+        <div class="skill-box">
+            <i class="fab fa-html5"></i>
+            <h3>HTML & CSS</h3>
+            <p>Web page structure and styling.</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fab fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Interactive website development.</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fas fa-database"></i>
+            <h3>Database</h3>
+            <p>Database concepts and management.</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fas fa-file-excel"></i>
+            <h3>MS Excel</h3>
+            <p>Basic spreadsheet operations.</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fas fa-chart-bar"></i>
+            <h3>Power BI & Tableau</h3>
+            <p>Currently practising data visualization.</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fas fa-code"></i>
+            <h3>Programming</h3>
+            <p>Learning programming and software concepts.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Projects -->
+<section class="projects" id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <div class="project-icon">
+                <i class="fas fa-seedling"></i>
+            </div>
+            <h3>Smart Farming Portal</h3>
+            <p>
+                A web-based platform connecting farmers and
+                retailers for managing agricultural products,
+                seeds and fertilizers.
+            </p>
+            <a href="https://smartfarmingportal.onrender.com/"
+               target="_blank" class="project-btn">
+                View Project
+            </a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">
+                <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Data Analytics Projects</h3>
+            <p>
+                Academic and practice-based work involving
+                spreadsheets, data analysis and visualization.
+            </p>
+            <a href="#contact" class="project-btn">
+                Know More
+            </a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">
+                <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>Mera Ration App Case Study</h3>
+            <p>
+                A fieldwork-based study of digital ration
+                service awareness and accessibility in
+                Kahatul village.
+            </p>
+            <a href="#contact" class="project-btn">
+                Know More
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Experience -->
+<section class="experience" id="experience">
+    <h2 class="heading">My <span>Experience</span></h2>
+
+    <div class="experience-card">
+        <i class="fas fa-briefcase"></i>
+        <h3>TechnoHacks Internship</h3>
+        <p>
+            Completed internship tasks and gained practical
+            exposure to working on technical assignments.
+        </p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <form id="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+    </form>
+</section>
+
+<footer>
+    <p>Copyright © 2026 | My Personal Portfolio</p>
+    <a href="#home"><i class="fas fa-arrow-up"></i></a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
